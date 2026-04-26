@@ -1,0 +1,467 @@
+/* ---- global ---- */
+@font-face {
+  font-family: EXO;
+  src: url(../Exo/Exo-VariableFont_wght.ttf);
+}
+* {
+  font-family: EXO;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body::selection {
+  background-color: #a684fc;
+  color: white;
+}
+:root {
+  --main-color: #9118fb;
+  --hover-color: #7e00dd;
+  --client-color: #57168e;
+}
+a,
+span {
+  display: inline-block;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+ul {
+  padding-left: 0;
+}
+img {
+  width: 100%;
+  display: block;
+}
+.py-8 {
+  padding: 5rem;
+}
+h1 {
+  font-size: 3.75rem;
+}
+/* ----navbar---- */
+.nav-link {
+  position: relative;
+  text-decoration: none;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #9712fa;
+  transition: width 0.3s ease;
+}
+.nav-link:hover {
+  color: #9712fa;
+}
+.nav-link:hover::after {
+  width: 100%;
+}
+/* ================================= */
+
+/* ---- header start---- */
+header {
+  background-image:
+    linear-gradient(#6b0cd19a, #6f1ac9ac), url(../images/others/hero-bg-img.png);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+.form-btn {
+  background-color: #9712fa;
+  color: white;
+}
+.form-btn:hover {
+  background-color: #7e00dc;
+  color: white;
+}
+.form-control:focus {
+  box-shadow: 0 0 10px #7e00dc;
+}
+.form-select:focus {
+  box-shadow: 0 0 10px #7e00dc;
+}
+.nav-link:focus {
+  color: var(--main-color);
+}
+/* ---- header end ---- */
+
+/* ---- premium start ----*/
+
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.section-label::before,
+.section-label::after {
+  content: "";
+  width: 60px;
+  height: 2px;
+}
+.section-label::after {
+  background: linear-gradient(to left, white, var(--main-color));
+}
+.section-label::before {
+  background: linear-gradient(to right, white, var(--main-color));
+}
+.section-label span {
+  box-shadow: 0 0 0.1875rem gray;
+  background-color: #faf5ff;
+  color: #7c3aed;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.section-title {
+  font-size: 48px;
+  font-weight: 800;
+  color: var(--main-color);
+}
+.gradient-text {
+  background: linear-gradient(to right, #7c3aed, #f59e0b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.card {
+  box-shadow: 0px 3px 10px gray;
+}
+.card-owner-img img {
+  width: 30px;
+}
+.card:hover .card-img-top {
+  transform: scale(1.1);
+  overflow: hidden;
+}
+.card .card-img-top {
+  overflow: hidden;
+  transition: all 300ms;
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+.card-title h3 {
+  color: var(--main-color);
+}
+.owner-btn {
+  background-color: #ede9fe;
+  color: var(--main-color);
+  font-size: 14px;
+}
+.owner-btn:hover {
+  background-color: #ddd6fe;
+  color: var(--main-color);
+}
+.card-owner span {
+  font-size: 14px;
+}
+.featured {
+  background-color: var(--main-color);
+  color: white;
+  font-size: 0.875rem;
+}
+.fa-heart {
+  color: gray;
+}
+.fa-heart:hover {
+  color: red;
+}
+.camera {
+  position: absolute;
+  bottom: 50%;
+}
+.view-btn {
+  background: linear-gradient(to right, #8122fb, #9514fb);
+}
+/* ---- premium end ----*/
+
+/* ---- services start ---- */
+.nav-link {
+  color: rgb(73, 73, 73);
+}
+.nav-tabs .nav-link:focus {
+  color: var(--main-color);
+}
+.feature-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.buing-icon {
+  background: #ede9fe;
+  color: var(--main-color);
+}
+.selling-icon {
+  background-color: #dcfce7;
+  color: green;
+}
+.investing-icon {
+  background-color: #fef9c2;
+}
+.commercial-icon {
+  background-color: #e0e7fe;
+  color: blue;
+}
+.buying-btn {
+  background-color: var(--main-color);
+}
+.buying-btn:hover {
+  background-color: var(--hover-color);
+  color: white;
+}
+.services-img {
+  height: 400px;
+  object-fit: cover;
+}
+.services-badge {
+  box-shadow: 0 10px 30px gray;
+  min-width: 9.375rem;
+  height: 6.25rem;
+  position: absolute;
+  bottom: -3.125rem;
+  z-index: 500;
+}
+.services-badge h5 {
+  color: #7c3aed;
+  font-size: 22px;
+}
+.selling-btn:hover {
+  background-color: #008235;
+}
+.investing-btn {
+  background-color: #d0871d;
+}
+.investing-btn:hover {
+  background-color: #a65f13;
+  color: white;
+}
+/* ---- premium end ----*/
+/* ---- client start */
+.client {
+  background: linear-gradient(to right, #4d1799, #58168b);
+}
+.client img {
+  width: 60px;
+}
+.carousel-inner {
+  background-color: white;
+  color: black;
+  width: 70%;
+  margin: auto;
+  border-radius: 25px;
+}
+.carousel-indicators [data-bs-target] {
+  width: 0.625rem;
+  height: 0.625rem;
+  margin-inline: 7px;
+  border-radius: 50%;
+}
+.carousel-control-next-icon,
+.carousel-control-prev-icon {
+  background-color: #7945a4;
+  border-radius: 50%;
+}
+
+/* ---- client end */
+
+/*---- Help start ----*/
+.accordion-item {
+  margin-block: 20px;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 3px 3px 10px rgb(182, 182, 182);
+}
+.accordion-item:hover {
+  background-color: #f9fafb;
+}
+.accordion-button:focus {
+  background-color: transparent;
+  box-shadow: 0 0 0;
+}
+.accordion-button {
+  font-size: 18px;
+  font-weight: 800;
+}
+.accordion-body {
+  max-width: 70%;
+}
+/*---- Help end ---- */
+
+/* ---- get start ---- */
+.info {
+  padding: 20px;
+  border: solid 2px #f6f7f9;
+  transition: all 300ms;
+}
+.icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.375rem;
+  margin-bottom: 0.9375rem;
+  transition: all 300ms;
+}
+.info:hover .icon {
+  transform: scale(1.1);
+}
+.info:hover {
+  transform: translateY(-10px);
+}
+.bg-phone:hover {
+  border: solid 1px var(--main-color);
+}
+.bg-message:hover {
+  border: solid 1px #a12dfb;
+}
+.bg-location:hover {
+  border: solid 1px #e44be5;
+}
+.bg-chat:hover {
+  border: solid 1px blue;
+}
+.phone {
+  background-color: var(--main-color);
+}
+.phone-link {
+  color: var(--main-color);
+}
+.message {
+  background-color: #a12dfb;
+}
+.message-link {
+  color: #a12dfb;
+}
+.location {
+  background: linear-gradient(to right, #e44be5, #fa9433);
+}
+.location-link {
+  color: #e60a76;
+}
+.chat {
+  background-color: blue;
+}
+.chat-link {
+  color: blue;
+}
+.contact-info-card {
+  background-color: #f5f6f8;
+}
+.contact-form-card {
+  border: solid 1px rgb(203, 203, 203);
+}
+.contact-info-icon {
+  width: 40px;
+  height: 40px;
+  background: #ede9fe;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.contact-info-icon i {
+  color: #7c3aed;
+  font-size: 16px;
+}
+
+.contact-info-icon.red-icon {
+  background: #fee2e2;
+}
+
+.contact-info-icon.red-icon i {
+  color: #ef4444;
+}
+.connect-card {
+  background: linear-gradient(135deg, #7c3aed, #a855f7);
+}
+
+.social-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+.social-btn:hover {
+  background-color: #b55efb;
+  transform: translateY(-5px);
+}
+.contact-input {
+  border-color: #e5e7eb;
+  padding: 12px 15px;
+  border-radius: 8px;
+}
+
+.contact-input:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 3px #49179f75;
+}
+
+.agree-check {
+  background: #f5f3ff;
+}
+
+.agree-check .form-check-input:checked {
+  background-color: #7c3aed;
+  border-color: #7c3aed;
+}
+
+.send-btn {
+  background: linear-gradient(135deg, #7c3aed, #a855f7);
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: all 0.3s;
+}
+
+.send-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+/* ---- get end ---- */
+
+/* ---- footer start ---- */
+.footer {
+  background: linear-gradient(to right,#4D1699 , #58168B);
+}
+
+.footer-social {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  background-color: #7030a5;
+  text-decoration: none;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.footer-social:hover {
+  background-color: var(--hover-color);
+  transform: scale(1.11);
+}
+/* ---- footer end ---- */
